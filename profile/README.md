@@ -47,7 +47,7 @@ For agents, use the MCP server: run it locally with `npx -y @gridlinegpu/mcp`, o
 
 ## Team
 
-Founded by Akshit Pareek and Kartik Vashishta. Gridline is part of the Entrepreneurs First cohort.
+Founded by Akshit Pareek and Kartik Vashishta. Backed by Entrepreneurs First.
 
 ## Contact
 
