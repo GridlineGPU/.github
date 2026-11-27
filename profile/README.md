@@ -44,7 +44,6 @@ For agents, use the MCP server: run it locally with `npx -y @gridlinegpu/mcp`, o
 
 - [gridline-mcp](https://github.com/GridlineGPU/gridline-mcp): source for the Gridline MCP server
 - [wheels](https://github.com/GridlineGPU/wheels): upstream Python wheels our runtime images pin by URL and sha256
-- [gtm-stack](https://github.com/GridlineGPU/gtm-stack): a source-available, local-first GTM engineering stack
 
 ## Team
 
