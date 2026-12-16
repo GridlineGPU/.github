@@ -1,8 +1,6 @@
 # Gridline
 
-Gridline is a managed post-training and batch inference platform for open models.
-
-Fine-tuning, distillation and batch inference are live; reinforcement fine-tuning is next. Every job runs through one OpenAI-compatible API, and you own the weights: download your fine-tuned model and run it on your servers or ours.
+Gridline (gridlinegpu.com) turns the work you do most into your own small model, one that can outscore much larger models on that task at a fraction of the cost. Bring the data you already have, from labeled rows and documents to unstructured logs and traces. Gridline trains an open model on it, scores every version against your own held-out examples, and makes a new version live only when it scores at least as well, so the model keeps improving. Run it through an OpenAI-compatible API on our cloud or your own GPUs, and keep the full weights, with no lock-in.
 
 ## Quickstart
 
@@ -27,7 +25,7 @@ job = client.fine_tuning.jobs.create(model="qwen3.5-9b", training_file=training.
 print(job.gridline["quote"])  # the most it can cost, before it runs
 ```
 
-For agents, use the MCP server: run it locally with `npx -y @gridlinegpu/mcp`, or connect to the hosted endpoint at `https://api.gridlinegpu.com/mcp`.
+For agents, use the MCP server: run it locally with `npx -y @gridlinegpu/mcp`, or connect to the hosted endpoint at `https://api.gridlinegpu.com/mcp`. It is listed on [Glama](https://glama.ai/mcp/servers/GridlineGPU/gridline-mcp).
 
 ## Links
 
