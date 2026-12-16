@@ -25,7 +25,7 @@ job = client.fine_tuning.jobs.create(model="qwen3.5-9b", training_file=training.
 print(job.gridline["quote"])  # the most it can cost, before it runs
 ```
 
-For agents, use the MCP server: run it locally with `npx -y @gridlinegpu/mcp`, or connect to the hosted endpoint at `https://api.gridlinegpu.com/mcp`. It is listed on [Glama](https://glama.ai/mcp/servers/GridlineGPU/gridline-mcp).
+For agents, use the MCP server: run it locally (the npm package `@gridlinegpu/mcp` is coming back shortly), or connect to the hosted endpoint at `https://api.gridlinegpu.com/mcp`. It is listed on [Glama](https://glama.ai/mcp/servers/GridlineGPU/gridline-mcp).
 
 ## Links
 
@@ -41,6 +41,7 @@ For agents, use the MCP server: run it locally with `npx -y @gridlinegpu/mcp`, o
 ## Public repositories
 
 - [gridline-mcp](https://github.com/GridlineGPU/gridline-mcp): source for the Gridline MCP server
+- [fda-maude-classification-benchmark](https://github.com/GridlineGPU/fda-maude-classification-benchmark): FDA MAUDE benchmark, where a fine-tuned 4B model beat Claude Sonnet 5.5 on all four fields ([results](https://gridlinegpu.com/benchmarks/fda-maude), [case study](https://gridlinegpu.com/blog/fda-device-reports))
 - [wheels](https://github.com/GridlineGPU/wheels): upstream Python wheels our runtime images pin by URL and sha256
 
 ## Team
