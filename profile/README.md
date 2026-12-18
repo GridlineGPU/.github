@@ -25,7 +25,7 @@ job = client.fine_tuning.jobs.create(model="qwen3.5-9b", training_file=training.
 print(job.gridline["quote"])  # the most it can cost, before it runs
 ```
 
-For agents, use the MCP server: run it locally (the npm package `@gridlinegpu/mcp` is coming back shortly), or connect to the hosted endpoint at `https://api.gridlinegpu.com/mcp`. It is listed on [Glama](https://glama.ai/mcp/servers/GridlineGPU/gridline-mcp).
+For agents, use the MCP server: run it locally with `npx -y @gridlinegpu/mcp`, or connect to the hosted endpoint at `https://api.gridlinegpu.com/mcp`. It is listed on [Glama](https://glama.ai/mcp/servers/GridlineGPU/gridline-mcp).
 
 ## Links
 
