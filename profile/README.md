@@ -42,6 +42,7 @@ For agents, use the MCP server: run it locally with `npx -y @gridlinegpu/mcp`, o
 
 - [gridline-mcp](https://github.com/GridlineGPU/gridline-mcp): source for the Gridline MCP server
 - [fda-maude-classification-benchmark](https://github.com/GridlineGPU/fda-maude-classification-benchmark): FDA MAUDE benchmark, where a fine-tuned 4B model beat Claude Sonnet 5.5 on all four fields ([results](https://gridlinegpu.com/benchmarks/fda-maude), [case study](https://gridlinegpu.com/blog/fda-device-reports))
+- [recipes](https://github.com/GridlineGPU/recipes): runnable recipes for the Gridline loop
 - [wheels](https://github.com/GridlineGPU/wheels): upstream Python wheels our runtime images pin by URL and sha256
 
 ## Team
