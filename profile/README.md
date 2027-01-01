@@ -51,6 +51,6 @@ Founded by Akshit Pareek and Kartik Vashishta. Backed by Entrepreneurs First.
 
 ## Contact
 
-- Email: [support@gridlinegpu.com](mailto:support@gridlinegpu.com)
-- X: [@usegridline](https://x.com/usegridline)
+- Email: [support@basegrad.com](mailto:support@basegrad.com)
+- X: [@basegrad](https://x.com/basegrad)
 - LinkedIn: [Basegrad](https://www.linkedin.com/company/gridlinegpu/)
