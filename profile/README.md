@@ -13,7 +13,7 @@ basegrad login
 
 Sign in or sign up in your browser, check the code, and approve. In the same shell, run the `export GRIDLINE_TOKEN` line printed by login before starting Python. It reads the key from a private file without displaying it.
 
-This example uploads your file and shows the maximum training charge in USD under per-token pricing. The dry run does not start paid training.
+Use a non-sensitive sample for `train.jsonl`. This example uploads your file and shows the maximum training charge in USD under per-token pricing. The dry run does not start paid training.
 
 ```python
 import os
@@ -34,7 +34,7 @@ quote = preview.quote
 print(quote["per_token"]["max_charge_usd"])
 ```
 
-For agents, use the MCP server: run it locally with `npx -y @basegrad/mcp`, or connect to the hosted endpoint at `https://api.basegrad.com/mcp`. The server is listed on [Glama](https://glama.ai/mcp/servers/GridlineGPU/gridline-mcp).
+For agents, use the MCP server: run it locally with `npx -y @basegrad/mcp`, or connect to the hosted endpoint at `https://api.basegrad.com/mcp`.
 
 ## Links
 
@@ -61,5 +61,3 @@ Founded by Akshit Pareek and Kartik Vashishta. Backed by Entrepreneurs First.
 ## Contact
 
 - Email: [support@basegrad.com](mailto:support@basegrad.com)
-- X: [@usegridline](https://x.com/usegridline)
-- LinkedIn: [Basegrad](https://www.linkedin.com/company/gridlinegpu/)
